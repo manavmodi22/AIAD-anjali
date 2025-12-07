@@ -1,0 +1,158 @@
+.document-list {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.document-list-title {
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-bottom: 1px solid #e0e0e0;
+  background: white;
+  margin: 0;
+}
+
+.document-list-empty {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #999;
+}
+
+.document-list-empty p {
+  margin: 0.5rem 0;
+}
+
+.empty-hint {
+  font-size: 0.875rem;
+}
+
+.document-list-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
+
+.document-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s ease;
+}
+
+.document-item:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.document-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.document-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.document-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.document-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.document-meta {
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+
+.document-remove {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #999;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  line-height: 1;
+  transition: color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.document-remove:hover {
+  color: #c33;
+}
+
+.document-remove:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.document-item-error {
+  border-color: #fcc;
+  background: #fff5f5;
+}
+
+.document-status {
+  display: inline-block;
+  font-weight: 500;
+  margin-right: 0.5rem;
+}
+
+.document-status-uploading {
+  color: #667eea;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.document-status-processing {
+  color: #f59e0b;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.document-status-ready {
+  color: #10b981;
+}
+
+.document-status-error {
+  color: #ef4444;
+}
+
+.document-size {
+  color: #666;
+}
+
+.document-error-text {
+  color: #ef4444;
+  font-size: 0.7rem;
+  margin-top: 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
